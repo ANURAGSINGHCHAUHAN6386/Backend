@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 const url = 'http://localhost:4000';
 
@@ -88,9 +88,9 @@ const Login = () => {
 
         <p className="text-center text-sm text-gray-600">
           Don't have an account yet?{' '}
-          <a href="/signup" className="text-blue-600 hover:underline font-medium">
+          <Link to="/signup" className="text-blue-600 hover:underline font-medium">
             Sign up
-          </a>
+          </Link>
         </p>
       </div>
     </div>
